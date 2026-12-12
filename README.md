@@ -15,16 +15,16 @@ This repository only hosts the online demo of [SafeKeepVault](https://github.com
 
 ## This build
 
-- Version stamp: `v1.72 · build 644 · eed488a · 2026-12-04 · demo`
-- Built from SafeKeepVault release [`v1.72`](https://github.com/Pasalon0404/SafeKeepVault/releases/tag/v1.72) (commit [`eed488a`](https://github.com/Pasalon0404/SafeKeepVault/commit/eed488a)), which includes the demo changes from [PR #85](https://github.com/Pasalon0404/SafeKeepVault/pull/85), [PR #86](https://github.com/Pasalon0404/SafeKeepVault/pull/86) and [PR #111](https://github.com/Pasalon0404/SafeKeepVault/pull/111)
-- SHA-256 of `index.html`: `717c516e53a4beb5759d26ae06bfebe6b1185c53e01ad4088250d37d7f4a729f`
+- Version stamp: `v1.73 · build 662 · 40eec47 · 2026-12-11 · demo`
+- Built from SafeKeepVault release [`v1.73`](https://github.com/Pasalon0404/SafeKeepVault/releases/tag/v1.73) (commit [`40eec47`](https://github.com/Pasalon0404/SafeKeepVault/commit/40eec47)), which includes the demo changes from [PR #85](https://github.com/Pasalon0404/SafeKeepVault/pull/85), [PR #86](https://github.com/Pasalon0404/SafeKeepVault/pull/86) and [PR #111](https://github.com/Pasalon0404/SafeKeepVault/pull/111)
+- SHA-256 of `index.html`: `105a2675a19b9066c66f29282d268c9b5edfb520e3d2dd86fd9b8c8bda3da3a5`
 
 To rebuild it yourself:
 
 ```sh
 git clone https://github.com/Pasalon0404/SafeKeepVault.git
 cd SafeKeepVault
-git checkout v1.72
+git checkout v1.73
 cd app
 npm ci
 npm run build:demo
